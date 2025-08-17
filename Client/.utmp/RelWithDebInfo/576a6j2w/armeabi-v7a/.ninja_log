@@ -1,0 +1,23 @@
+# ninja log v5
+4	558	7639037559052384	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	12e9253e354556a2
+18	81	7639037554294451	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	7ada0cfca14df40d
+16	409	7639037557575116	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	678598b279f30f5d
+7	342	7639037556920612	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	862fbc7463f82866
+81	150	7639037555003868	C:/Users/Bono/Desktop/RookissProjects/C1/Client/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/576a6j2w/obj/armeabi-v7a/libswappywrapper.so	c2eb57b153d47d1c
+1	324	7639037556720096	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	fbc625ccaa2fd110
+6	390	7639037557392376	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1ae73fbf2cc507fa
+9	357	7639037557078211	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1de00484ac10dc9a
+11	342	7639037556900462	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	2c601a7e3b3047e5
+14	478	7639037558270100	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	51cba5d41ed5185a
+558	613	7639037559644633	C:/Users/Bono/Desktop/RookissProjects/C1/Client/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/576a6j2w/obj/armeabi-v7a/libgame.so	5c9144a1404f0197
+19	92	7639760539253286	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	7ada0cfca14df40d
+92	196	7639760540280757	C:/Users/Bono/Desktop/RookissProjects/C1/Client/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/576a6j2w/obj/armeabi-v7a/libswappywrapper.so	c2eb57b153d47d1c
+8	337	7639760541604519	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	fbc625ccaa2fd110
+10	352	7639760541786105	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1de00484ac10dc9a
+4	356	7639760541855332	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	862fbc7463f82866
+12	386	7639760542172035	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	2c601a7e3b3047e5
+16	401	7639760542322806	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	678598b279f30f5d
+6	421	7639760542510615	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1ae73fbf2cc507fa
+14	525	7639760543556891	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	51cba5d41ed5185a
+1	564	7639760543921950	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	12e9253e354556a2
+564	624	7639760544559449	C:/Users/Bono/Desktop/RookissProjects/C1/Client/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/576a6j2w/obj/armeabi-v7a/libgame.so	5c9144a1404f0197
